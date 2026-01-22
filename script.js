@@ -9,6 +9,7 @@ function convertCurrency() {
         EUR: 0.9,
         RUB: 90,
         GBP: 0.85,
+        NGN: 1500
     };
 
     // ${amount / currencies[currencyFrom] * currencies[currencyTo]}
@@ -20,7 +21,14 @@ function convertCurrency() {
         return result.toFixed(2);
     }
 
-    console.log(`We can convert:\n USD: ${currencies.USD}\n JPY: ${currencies.JPY}\n EUR: ${currencies.EUR}\n RUB: ${currencies.RUB}\n GBP: ${currencies.GBP}`);
+    console.log(`We can convert:
+ USD: ${currencies.USD}
+ JPY: ${currencies.JPY}
+ EUR: ${currencies.EUR}
+ RUB: ${currencies.RUB}
+ GBP: ${currencies.GBP}
+ NGN: ${currencies.NGN}`);
+
     
     let currencyFrom;
     let currencyTo;
